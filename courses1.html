@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Courses</title>
+<link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+<nav>
+<h2 id="siteLogo">EduLearn</h2>
+
+<div>
+    <a id="homeNav" href="index1.html">Home</a>
+    <a id="coursesNav" href="courses1.html">Courses</a>
+    <a id="profileNav" href="profile1.html">Profile</a>
+    <a id="logoutBtn" href="#" onclick="logout()">Logout</a>
+</div>
+</nav>
+
+<h1 class="title" id="coursesTitle">Our Courses</h1>
+
+<div class="search-box">
+<input type="text" id="searchCourse" placeholder="Search course name">
+<button id="searchBtn" onclick="searchCourse()">Search</button>
+</div>
+
+<p id="searchMessage"></p>
+
+<div class="course-container">
+
+<div class="course" id="courseWebDev">
+<h3>Web Development</h3>
+<p>HTML, CSS, JavaScript Basics</p>
+<button id="webEnrollBtn" onclick="enroll('Web Development')">Enroll</button>
+</div>
+
+<div class="course" id="coursePython">
+<h3>Python Programming</h3>
+<p>Beginner to Advanced Python</p>
+<button id="pythonEnrollBtn" onclick="enroll('Python Programming')">Enroll</button>
+</div>
+
+<div class="course" id="courseDevOps">
+<h3>DevOps Fundamentals</h3>
+<p>CI/CD and automation</p>
+<button id="devopsEnrollBtn" onclick="enroll('DevOps Fundamentals')">Enroll</button>
+</div>
+
+<div class="course" id="courseDSA">
+<h3>Data Structures</h3>
+<p>Learn Algorithms and DSA</p>
+<button id="dsaEnrollBtn" onclick="enroll('Data Structures')">Enroll</button>
+</div>
+
+<div class="course" id="courseML">
+<h3>Machine Learning</h3>
+<p>Introduction to AI & ML</p>
+<button id="mlEnrollBtn" onclick="enroll('Machine Learning')">Enroll</button>
+</div>
+
+</div>
+
+<footer class="footer">
+<div class="footer-content">
+<h3>Why Join EduLearn?</h3>
+<ul>
+<li>100+ Online Courses</li>
+<li>Industry Instructors</li>
+<li>Course Completion Certificates</li>
+<li>Community Learning Support</li>
+</ul>
+</div>
+<p class="footer-copy">© 2026 EduLearn. All rights reserved.</p>
+</footer>
+
+<script src="script1.js"></script>
+</body>
+</html>

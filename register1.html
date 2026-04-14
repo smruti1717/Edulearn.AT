@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register - EduLearn</title>
+<link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+<nav>
+<h2 id="logo">EduLearn</h2>
+
+<div class="nav-links">
+    <a id="homeLink" href="index1.html">Home</a>
+    <a id="coursesLink" href="courses1.html">Courses</a>
+    <a id="profileLink" href="profile1.html">Profile</a>
+    <a id="loginLink" href="login1.html">Login</a>
+</div>
+</nav>
+
+
+<div class="form-box">
+
+<h2 id="registerTitle">Register</h2>
+
+<p class="subtitle">Create your EduLearn account</p>
+
+<label for="regUser">Username</label>
+<input type="text" id="regUser" placeholder="Enter Username">
+
+<label for="regPass">Password</label>
+<input type="password" id="regPass" placeholder="Enter Password">
+
+<!-- extra field -->
+<label for="email">Email</label>
+<input type="text" id="email" placeholder="Enter Email">
+
+<!-- redundant element for testing -->
+<label class="terms-box">
+<input type="checkbox" id="terms">
+<span>I agree to Terms & Conditions</span>
+</label>
+
+<button id="registerBtn" onclick="register()">Register</button>
+
+<p>Already have account? <a id="loginRedirect" href="login1.html">Login</a></p>
+
+</div>
+
+
+<footer class="footer">
+
+<div class="footer-content">
+
+<h3>Why Join EduLearn?</h3>
+
+<ul id="footerFeatures">
+<li>100+ Online Courses</li>
+<li>Industry Instructors</li>
+<li>Course Completion Certificates</li>
+<li>Community Learning Support</li>
+</ul>
+
+</div>
+
+<p class="footer-copy">© 2026 EduLearn. All rights reserved.</p>
+
+</footer>
+
+
+<script src="script1.js"></script>
+
+</body>
+</html>
